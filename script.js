@@ -1345,7 +1345,7 @@ let products = [
     "name": "Desayuno Criollo",
     "category": "Sandwiches",
     "desc": "Delicioso desayuno criollo de arepas acompañado de caraotas, carne mechada, huevo, aguacate y queso llanero.",
-    "price": 7,
+    "price": 7.5,
     "image": "image/Criollo.jpg",
     "isWeight": false,
     "addons": [],
