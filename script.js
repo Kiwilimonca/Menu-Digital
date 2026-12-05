@@ -37,7 +37,7 @@ let products = [
     "name": "Jugo de Piña",
     "category": "Jugos Básicos",
     "desc": "",
-    "price": 3,
+    "price": 3.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
     "addons": [
@@ -85,7 +85,7 @@ let products = [
     "name": "Jugo de Mango",
     "category": "Jugos Básicos",
     "desc": "",
-    "price": 3.5,
+    "price": 4,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
     "addons": [
@@ -161,31 +161,11 @@ let products = [
     "sizes": []
   },
   {
-    "id": 1794169766631,
-    "name": "Jugo de Naranja Liquido",
-    "category": "Jugos Básicos",
-    "desc": "",
-    "price": 3,
-    "image": "image/Kiwilimon.jpg",
-    "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
-    "removals": [],
-    "sizes": [
-      { "name": "250ml", "price": 0 },
-      { "name": "330ml", "price": 1 },
-      { "name": "500ml", "price": 3 }
-    ]
-  },
-  {
     "id": 1794169929279,
     "name": "Jugo de Naranja Concentrado",
     "category": "Jugos Básicos",
     "desc": "",
-    "price": 3,
+    "price": 4,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
     "addons": [
@@ -196,8 +176,8 @@ let products = [
     "removals": [],
     "sizes": [
       { "name": "250ml", "price": 0 },
-      { "name": "330ml", "price": 2 },
-      { "name": "500ml", "price": 3 }
+      { "name": "330ml", "price": 1.5 },
+      { "name": "500ml", "price": 3.5 }
     ]
   },
   {
@@ -221,7 +201,7 @@ let products = [
   "name": "Jugo de Melocoton",
   "category": "Jugos Básicos",
   "desc": "",
-  "price": 4.5,
+  "price": 5,
   "image": "image/Kiwilimon.jpg",
   "isWeight": false,
   "addons": [
