@@ -162,7 +162,7 @@ let products = [
   },
   {
     "id": 1794169929279,
-    "name": "Jugo de Naranja Concentrado",
+    "name": "Jugo de Naranja",
     "category": "Jugos Básicos",
     "desc": "",
     "price": 4,
