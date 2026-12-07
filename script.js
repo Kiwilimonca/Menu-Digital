@@ -899,7 +899,7 @@ let products = [
     "name": "Cafe Latte",
     "category": "Cafés",
     "desc": "",
-    "price": 2.99,
+    "price": 3,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
     "addons": [],
