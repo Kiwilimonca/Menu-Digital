@@ -1331,6 +1331,18 @@ let products = [
     "addons": [],
     "removals": [],
     "sizes": []
+  },
+  {
+  "id": 1796757374138,
+  "name": "Fresas",
+  "category": "Frutas",
+  "desc": "",
+  "price": 12,
+  "image": "image/Kiwilimon.jpg",
+  "isWeight": true,
+  "addons": [],
+  "removals": [],
+  "sizes": []
   }
 ];
 
