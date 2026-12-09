@@ -1613,8 +1613,17 @@ function selectDelivery(type) {
   $('pickup-option')?.classList.toggle('selected', type === 'pickup');
   $('delivery-option')?.classList.toggle('selected', type === 'delivery');
   $('customer-address')?.classList.toggle('hidden', type !== 'delivery');
-}
 
+  const pointOfSaleButton = document.querySelector(
+    '#payment-options [data-payment="Punto de Venta"]'
+  );
+  pointOfSaleButton?.classList.toggle('hidden', type === 'delivery');
+
+  if (type === 'delivery' && paymentMethod === 'Punto de Venta') {
+    pointOfSaleButton?.classList.remove('selected');
+    paymentMethod = '';
+  }
+}
 function sendOrder() {
   if (!cart.length) return;
   const name = $('customer-name')?.value.trim() || '';
