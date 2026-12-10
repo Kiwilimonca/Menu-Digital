@@ -237,7 +237,7 @@ let products = [
     "name": "Duplicado Fresa Parchita",
     "category": "Jugos duplicados",
     "desc": "",
-    "price": 4,
+    "price": 5.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
     "addons": [
@@ -333,7 +333,7 @@ let products = [
     "name": "Duplicado Mango Parchita",
     "category": "Jugos duplicados",
     "desc": "",
-    "price": 3,
+    "price": 4.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
     "addons": [
@@ -349,7 +349,7 @@ let products = [
     "name": "Duplicado Piña Parchita",
     "category": "Jugos duplicados",
     "desc": "",
-    "price": 3,
+    "price": 4,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
     "addons": [
