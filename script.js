@@ -54,7 +54,7 @@ let products = [
     "category": "Jugos Básicos",
     "desc": "",
     "price": 4.5,
-    "image": "image/Kiwilimon.jpg",
+    "image": "image/Jparchita.jpg",
     "isWeight": false,
     "addons": [
       { "name": "Leche", "price": 1 },
@@ -70,7 +70,7 @@ let products = [
     "category": "Jugos Básicos",
     "desc": "",
     "price": 4.5,
-    "image": "image/Kiwilimon.jpg",
+    "image": "image/Jguanabana.jpg",
     "isWeight": false,
     "addons": [
       { "name": "Leche", "price": 1 },
@@ -166,7 +166,7 @@ let products = [
     "category": "Jugos Básicos",
     "desc": "",
     "price": 4,
-    "image": "image/Kiwilimon.jpg",
+    "image": "image/Jnaranja.jpg",
     "isWeight": false,
     "addons": [
       { "name": "Leche", "price": 1 },
@@ -220,7 +220,7 @@ let products = [
   "category": "Jugos Básicos",
   "desc": "",
   "price": 4.5,
-  "image": "image/Kiwilimon.jpg",
+  "image": "image/Jfresa.jpg",
   "isWeight": false,
  "addons": [
       { "name": "Leche", "price": 1 },
