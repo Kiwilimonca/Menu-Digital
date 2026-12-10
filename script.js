@@ -161,24 +161,38 @@ let products = [
     "sizes": []
   },
   {
-    "id": 1794169929279,
-    "name": "Jugo de Naranja",
-    "category": "Jugos Básicos",
-    "desc": "",
-    "price": 4,
-    "image": "image/Jnaranja.jpg",
-    "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
-    "removals": [],
-    "sizes": [
-      { "name": "250ml", "price": 0 },
-      { "name": "330ml", "price": 1.5 },
-      { "name": "500ml", "price": 3.5 }
-    ]
+  "id": 1794169929279,
+  "name": "Jugo de Naranja",
+  "category": "Jugos Básicos",
+  "desc": "",
+  "price": 5.5,
+  "image": "image/Jnaranja.jpg",
+  "isWeight": false,
+  "addons": [
+    {
+      "name": "Leche",
+      "price": 1
+    },
+    {
+      "name": "Yogurt",
+      "price": 1.5
+    },
+    {
+      "name": "Vainilla",
+      "price": 0.2
+    }
+  ],
+  "removals": [],
+  "sizes": [
+    {
+      "name": "330ml",
+      "price": 0
+    },
+    {
+      "name": "500ml",
+      "price": 2.5
+    }
+  ]
   },
   {
     "id": 1794180429636,
