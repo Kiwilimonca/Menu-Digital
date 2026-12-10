@@ -190,7 +190,7 @@ let products = [
     },
     {
       "name": "500ml",
-      "price": 2.5
+      "price": 2
     }
   ]
   },
