@@ -331,7 +331,7 @@ let products = [
     "name": "Duplicado Papaya Parchita",
     "category": "Jugos duplicados",
     "desc": "",
-    "price": 3,5,
+    "price": 3.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
     "addons": [
