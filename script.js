@@ -1357,6 +1357,66 @@ let products = [
   "addons": [],
   "removals": [],
   "sizes": []
+  },
+  {
+  "id": 1797079506210,
+  "name": "Mini Parfait 250ml",
+  "category": "Eventos",
+  "desc": "A partir de 6Und",
+  "price": 7,
+  "image": "",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797079595210,
+  "name": "Mini Parfait 5oz",
+  "category": "Eventos",
+  "desc": "A partir de 6und",
+  "price": 5,
+  "image": "",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797079692251,
+  "name": "Mini Panquecas",
+  "category": "Eventos",
+  "desc": "Delicioso Mini Panquecas excelente para compartir, 5 torres de 5Und",
+  "price": 7,
+  "image": "",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797079804766,
+  "name": "Pinchos de Frutas",
+  "category": "Eventos",
+  "desc": "Set de pinchos de frutas de 6Und, Uva, fresas, piña y kiwi excelente para compartir",
+  "price": 9,
+  "image": "",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797079874583,
+  "name": "Mini ensalada de 5oz",
+  "category": "Eventos",
+  "desc": "Mini ensaladas de Kiwi, fresas, melocotón, uva y manzana",
+  "price": 2.5,
+  "image": "",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": []
   }
 ];
 
