@@ -1543,7 +1543,7 @@ let products = [
   "category": "Frutas",
   "desc": "",
   "price": 3.8,
-  "image": "",
+  "image": "image/Pina.jpg",
   "isWeight": false,
   "addons": [],
   "removals": [],
