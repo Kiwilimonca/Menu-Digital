@@ -1560,7 +1560,127 @@ let products = [
   "addons": [],
   "removals": [],
   "sizes": []
-  }
+  },
+  {
+  "id": 1797110646934,
+  "name": "Parchita",
+  "category": "Frutas",
+  "desc": "",
+  "price": 5,
+  "image": "",
+  "isWeight": true,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797110672300,
+  "name": "Coco",
+  "category": "Frutas",
+  "desc": "",
+  "price": 3,
+  "image": "",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797110714283,
+  "name": "Limon",
+  "category": "Frutas",
+  "desc": "",
+  "price": 4.2,
+  "image": "",
+  "isWeight": true,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797110746179,
+  "name": "Naranja Nacional",
+  "category": "Frutas",
+  "desc": "",
+  "price": 2.7,
+  "image": "",
+  "isWeight": true,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797110773175,
+  "name": "Granada",
+  "category": "Frutas",
+  "desc": "",
+  "price": 13,
+  "image": "",
+  "isWeight": true,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797110805218,
+  "name": "Mandarina Importada",
+  "category": "Frutas",
+  "desc": "",
+  "price": 9,
+  "image": "",
+  "isWeight": true,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797110826395,
+  "name": "Naranja Importada",
+  "category": "Frutas",
+  "desc": "",
+  "price": 6.98,
+  "image": "",
+  "isWeight": true,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797110862076,
+  "name": "Aguacate",
+  "category": "Frutas",
+  "desc": "",
+  "price": 4.5,
+  "image": "",
+  "isWeight": true,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797110908116,
+  "name": "Cereza (250gr)",
+  "category": "Frutas",
+  "desc": "",
+  "price": 8,
+  "image": "",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797110928697,
+  "name": "Ciruela",
+  "category": "Frutas",
+  "desc": "",
+  "price": 9.5,
+  "image": "",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
 ];
 
 // Variables de estado del menú
