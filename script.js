@@ -1554,7 +1554,7 @@ let products = [
   "name": "Cambur",
   "category": "Frutas",
   "desc": "",
-  "price": 1.88,
+  "price": 1.80,
   "image": "",
   "isWeight": true,
   "addons": [],
