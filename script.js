@@ -1335,7 +1335,7 @@ let products = [
   },
   {
   "id": 1796757374138,
-  "name": "Frutas por peso",
+  "name": "Fresas",
   "category": "Frutas",
   "desc": "",
   "price": 12,
