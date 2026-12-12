@@ -579,18 +579,6 @@ let products = [
     "sizes": []
   },
   {
-    "id": 1794185315607,
-    "name": "Choco Ice",
-    "category": "Especiales",
-    "desc": "",
-    "price": 6,
-    "image": "image/Kiwilimon.jpg",
-    "isWeight": false,
-    "addons": [],
-    "removals": ["Sin azucar"],
-    "sizes": []
-  },
-  {
     "id": 1794185372597,
     "name": "Coquitos",
     "category": "Especiales",
