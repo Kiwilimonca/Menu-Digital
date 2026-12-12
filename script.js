@@ -1,7 +1,7 @@
 const categories = [
-  'Todos', 'Jugos Básicos', 'Panquecas', 'Sandwiches', 'Snack y saludable', 'Acai bowl',
+  'Todos', 'Frutas', 'Jugos Básicos', 'Panquecas', 'Sandwiches', 'Snack y saludable', 'Acai bowl',
   'Michell parfait', 'Bowl', 'Ensaladas', 'Fresas con crema', 'Tizanas', 'Jugos duplicados', 'Limonadas', 'Smoothies', 'Especiales',
-  'Cafés', 'Infusiones', 'Detox', 'Mojitos', 'Aromaticas', 'Frutas', 'Eventos'
+  'Cafés', 'Infusiones', 'Detox', 'Mojitos', 'Aromaticas', 'Eventos'
 ];
 
 const categoryColors = {
