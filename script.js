@@ -21,7 +21,7 @@ let products = [
     "category": "Jugos Básicos",
     "desc": "",
     "price": 4.5,
-    "image": "image/Kiwilimon.jpg",
+    "image": "image/Jfresa.jpg",
     "isWeight": false,
     "addons": [
       { "name": "Leche", "price": 1 },
@@ -233,7 +233,7 @@ let products = [
   "category": "Jugos Básicos",
   "desc": "",
   "price": 4.5,
-  "image": "image/Jfresa.jpg",
+  "image": "image/Kiwilimon.jpg",
   "isWeight": false,
  "addons": [
       { "name": "Leche", "price": 1 },
