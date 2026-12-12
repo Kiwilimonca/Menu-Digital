@@ -2,7 +2,7 @@ const categories = [
   'Todos', 'Panquecas', 'Sandwiches', 'Snack y saludable', 'Acai bowl',
   'Michell parfait', 'Bowl', 'Ensaladas', 'Fresas con crema', 'Tizanas',
   'Jugos Básicos', 'Jugos duplicados', 'Limonadas', 'Smoothies', 'Especiales',
-  'Cafés', 'Infusiones', 'Detox', 'Mojitos', 'Aromaticas', 'Frutas'
+  'Cafés', 'Infusiones', 'Detox', 'Mojitos', 'Aromaticas', 'Frutas', 'Eventos'
 ];
 
 const categoryColors = {
@@ -11,7 +11,7 @@ const categoryColors = {
   'Bowl': '#e5d66c', 'Ensaladas': '#bdd989', 'Fresas con crema': '#efa4a6',
   'Tizanas': '#f2c662', 'Jugos Básicos': '#e9a86d', 'Jugos duplicados': '#eea3a7',
   'Limonadas': '#e9dc72', 'Especiales': '#b9d084', 'Cafés': '#c9a37e', 'Infusiones': '#c4a8cf',
-  'Detox': '#a9d39e', 'Mojitos': '#f1bf73', 'Aromaticas': '#a9d39e', 'Frutas': '#d2df80'
+  'Detox': '#a9d39e', 'Mojitos': '#f1bf73', 'Aromaticas': '#a9d39e', 'Frutas': '#d2df80', 'Eventos': '#b9d084'
 };
 
 // Arreglo central de productos (Modificable directamente aquí)
