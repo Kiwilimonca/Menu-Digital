@@ -1638,7 +1638,7 @@ let products = [
   "name": "Naranja Importada",
   "category": "Frutas",
   "desc": "",
-  "price": 6.98,
+  "price": 7,
   "image": "image/Naranjai.jpg",
   "isWeight": true,
   "addons": [],
