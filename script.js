@@ -1335,7 +1335,7 @@ let products = [
   },
   {
   "id": 1796757374138,
-  "name": "Fresas",
+  "name": "Frutas por peso",
   "category": "Frutas",
   "desc": "",
   "price": 12,
@@ -1490,7 +1490,7 @@ function productCard(product, index) {
         <h4 class="product-title">${escapeHtml(product.name)}</h4>
         <p class="product-desc">${escapeHtml(product.desc || '')}</p>
         <div class="product-foot">
-          <span class="price">${money(product.price)}</span>
+          <span class="price">${money(product.price)}${product.isWeight ? '/kg' : ''}</span>
           <button class="add-button" type="button" data-add-product="${product.id}">Agregar</button>
         </div>
       </div>
@@ -1574,7 +1574,7 @@ function renderCustomization() {
       <label class="option-label-card"><span><input type="checkbox" data-draft-removal="${escapeHtml(removal)}" ${draft.removals.includes(removal) ? 'checked' : ''}>${escapeHtml(removal)}</span></label>
     `).join('')}</div></div>`);
   }
-  sections.push(`<div class="checkout-total"><span>Precio estimado</span><strong>${money(productTotal({ ...product, selectedSize: draft.size, selectedAddons: draft.addons, chosenWeight: Number(draft.weight) || 1 }))}</strong></div>`);
+  sections.push(`<div class="checkout-total"><span>Precio estimado</span><strong id="draft-estimated-total">${money(productTotal({ ...product, selectedSize: draft.size, selectedAddons: draft.addons, chosenWeight: Number(draft.weight) || 1 }))}</strong></div>`);
   $('customization-content').innerHTML = sections.join('');
 
   $('customization-content').querySelectorAll('input[name="draft-size"]').forEach((input) => input.addEventListener('change', () => {
@@ -1592,7 +1592,12 @@ function renderCustomization() {
   }));
   $('draft-weight')?.addEventListener('input', (event) => {
     draft.weight = event.target.value;
-    renderCustomization();
+    $('draft-estimated-total').textContent = money(productTotal({
+      ...product,
+      selectedSize: draft.size,
+      selectedAddons: draft.addons,
+      chosenWeight: Number(draft.weight) || 1
+    }));
   });
   $('draft-comment')?.addEventListener('input', (event) => {
     draft.comment = event.target.value;
