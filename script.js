@@ -1133,19 +1133,29 @@ let products = [
     ]
   },
   {
-    "id": 1794334284174,
-    "name": "Bowl de Yogurt",
-    "category": "Bowl",
-    "desc": "",
-    "price": 12,
-    "image": "image/Bowl.jpg",
-    "isWeight": false,
-    "addons": [],
-    "removals": [],
-    "sizes": [
-      { "name": "Reduccion de Parchita", "price": 0 },
-      { "name": "Mermelada de Piña", "price": 0 }
-    ]
+  "id": 1794334284174,
+  "name": "Bowl de Yogurt",
+  "category": "Bowl",
+  "desc": "",
+  "price": 12,
+  "image": "image/Bowl.jpg",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": [
+    {
+      "name": "Reduccion de Parchita",
+      "price": 0
+    },
+    {
+      "name": "Mermelada de Piña",
+      "price": 0
+    },
+    {
+      "name": "Sirope de frutos rojos",
+      "price": 0
+    }
+  ]
   },
   {
     "id": 1794334305729,
