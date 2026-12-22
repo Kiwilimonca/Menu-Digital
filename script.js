@@ -1707,7 +1707,7 @@ let products = [
   "id": 1797954838191,
   "name": "Mini Bowl de Yogurt",
   "category": "Eventos",
-  "desc": "",
+  "desc": "Se vende apartir de 6Und",
   "price": 5,
   "image": "image/Minibowl.jpg",
   "isWeight": false,
