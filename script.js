@@ -1691,6 +1691,43 @@ let products = [
   "removals": [],
   "sizes": []
   },
+  {
+  "id": 1797954694346,
+  "name": "Ensalada Domo 250ml",
+  "category": "Eventos",
+  "desc": "Se vende apartir de 6Und",
+  "price": 5.5,
+  "image": "image/Ensaladad250.jpg",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": []
+  },
+  {
+  "id": 1797954838191,
+  "name": "Mini Bowl de Yogurt",
+  "category": "Eventos",
+  "desc": "",
+  "price": 5,
+  "image": "image/Minibowl.jpg",
+  "isWeight": false,
+  "addons": [],
+  "removals": [],
+  "sizes": [
+    {
+      "name": "Reduccion de Parchita",
+      "price": 0
+    },
+    {
+      "name": "Mermelada de Piña",
+      "price": 0
+    },
+    {
+      "name": "Sirope de frutos rojos",
+      "price": 0
+    }
+  ]
+  },
 ];
 
 // Variables de estado del menú
