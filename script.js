@@ -13,6 +13,19 @@ const categoryColors = {
   'Detox': '#a9d39e', 'Mojitos': '#f1bf73', 'Aromaticas': '#a9d39e', 'Frutas': '#d2df80', 'Eventos': '#b9d084'
 };
 
+const addonGroups = [
+  {
+    id: 'adicionales-jugos',
+    name: 'Adicionales de jugos',
+    categories: ['Jugos Básicos', 'Jugos duplicados'],
+    addons: [
+      { name: 'Leche', price: 1 },
+      { name: 'Yogurt', price: 1.5 },
+      { name: 'Vainilla', price: 0.2 }
+    ]
+  }
+];
+
 // Arreglo central de productos (Modificable directamente aquí)
 let products = [
   {
@@ -23,11 +36,6 @@ let products = [
     "price": 4.5,
     "image": "image/Jfresa.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -39,11 +47,6 @@ let products = [
     "price": 3.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -55,11 +58,6 @@ let products = [
     "price": 4.5,
     "image": "image/Jparchita.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -71,11 +69,6 @@ let products = [
     "price": 4.5,
     "image": "image/Jguanabana.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -87,11 +80,6 @@ let products = [
     "price": 4,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -103,11 +91,6 @@ let products = [
     "price": 3,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -119,11 +102,6 @@ let products = [
     "price": 3,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -135,11 +113,6 @@ let products = [
     "price": 3,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -151,11 +124,6 @@ let products = [
     "price": 2.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -167,20 +135,6 @@ let products = [
   "price": 5.5,
   "image": "image/Jnaranja.jpg",
   "isWeight": false,
-  "addons": [
-    {
-      "name": "Leche",
-      "price": 1
-    },
-    {
-      "name": "Yogurt",
-      "price": 1.5
-    },
-    {
-      "name": "Vainilla",
-      "price": 0.2
-    }
-  ],
   "removals": [],
   "sizes": [
     {
@@ -201,11 +155,6 @@ let products = [
     "price": 6,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -217,11 +166,6 @@ let products = [
   "price": 5,
   "image": "image/Kiwilimon.jpg",
   "isWeight": false,
-  "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
   "removals": [
     "Sin azucar"
   ],
@@ -235,11 +179,6 @@ let products = [
   "price": 4.5,
   "image": "image/Kiwilimon.jpg",
   "isWeight": false,
- "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
   "removals": [
     "Sin azucar"
   ],
@@ -253,11 +192,6 @@ let products = [
     "price": 5.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -269,11 +203,6 @@ let products = [
     "price": 4.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -285,11 +214,6 @@ let products = [
     "price": 4.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -301,11 +225,6 @@ let products = [
     "price": 3,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -317,11 +236,6 @@ let products = [
     "price": 3,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -333,11 +247,6 @@ let products = [
     "price": 3.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -349,11 +258,6 @@ let products = [
     "price": 4.5,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -365,11 +269,6 @@ let products = [
     "price": 4,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
-    "addons": [
-      { "name": "Leche", "price": 1 },
-      { "name": "Yogurt", "price": 1.5 },
-      { "name": "Vainilla", "price": 0.2 }
-    ],
     "removals": ["Sin azucar"],
     "sizes": []
   },
@@ -1777,6 +1676,21 @@ function productTotal(item) {
   return base;
 }
 
+function productAddons(product) {
+  const addons = new Map();
+  const groups = addonGroups.filter((group) =>
+    group.categories.includes(product.category) || product.addonGroupIds?.includes(group.id)
+  );
+  groups.forEach((group) => group.addons.forEach((addon) => {
+    const key = addon.name.trim().toLocaleLowerCase();
+    if (!addons.has(key)) addons.set(key, addon);
+  }));
+  (product.addons || []).forEach((addon) => {
+    addons.set(addon.name.trim().toLocaleLowerCase(), addon);
+  });
+  return [...addons.values()];
+}
+
 function filteredProducts() {
   return products.filter((p) => {
     const matchesCategory = activeCategory === 'Todos' || p.category === activeCategory;
@@ -1879,9 +1793,10 @@ function renderCustomization() {
       <label class="option-label-card"><span><input type="radio" name="draft-size" value="${escapeHtml(size.name)}" ${draft.size?.name === size.name ? 'checked' : ''}>${escapeHtml(size.name)}</span><span class="option-price">${size.price ? `+${money(size.price)}` : 'incluido'}</span></label>
     `).join('')}</div></div>`);
   }
-  if (product.addons?.length) {
-    sections.push(`<div class="option-group"><span class="option-label">¿Algo más?</span><div class="option-list">${product.addons.map((addon) => `
-      <label class="option-label-card"><span><input type="checkbox" data-draft-addon="${escapeHtml(addon.name)}" ${draft.addons.some((item) => item.name === addon.name) ? 'checked' : ''}>${escapeHtml(addon.name)}</span><span class="option-price">${addon.price ? `+${money(addon.price)}` : 'incluido'}</span></label>
+  const availableAddons = productAddons(product);
+  if (availableAddons.length) {
+    sections.push(`<div class="option-group"><span class="option-label">¿Algo más?</span><div class="option-list">${availableAddons.map((addon, index) => `
+      <label class="option-label-card"><span><input type="checkbox" data-draft-addon="${index}" ${draft.addons.some((item) => item.name === addon.name) ? 'checked' : ''}>${escapeHtml(addon.name)}</span><span class="option-price">${addon.price ? `+${money(addon.price)}` : 'incluido'}</span></label>
     `).join('')}</div></div>`);
   }
   
@@ -1905,7 +1820,7 @@ function renderCustomization() {
     renderCustomization();
   }));
   $('customization-content').querySelectorAll('[data-draft-addon]').forEach((input) => input.addEventListener('change', () => {
-    const addon = product.addons.find((item) => item.name === input.dataset.draftAddon);
+    const addon = availableAddons[Number(input.dataset.draftAddon)];
     draft.addons = input.checked ? [...draft.addons, addon] : draft.addons.filter((item) => item.name !== addon.name);
     renderCustomization();
   }));
@@ -2104,8 +2019,24 @@ function openProductForm(productId = 0) {
   if ($('product-sizes')) $('product-sizes').value = (product?.sizes || []).map((s) => `${s.name}: ${s.price}`).join(', ');
   if ($('product-addons')) $('product-addons').value = (product?.addons || []).map((a) => `${a.name}: ${a.price}`).join(', ');
   if ($('product-removals')) $('product-removals').value = (product?.removals || []).join(', ');
-  
+  renderProductAddonGroups(product?.addonGroupIds || []);
+
   openLayer('product-modal');
+}
+
+function renderProductAddonGroups(selectedGroupIds) {
+  const container = $('product-addon-groups');
+  if (!container) return;
+  if (!addonGroups.length) {
+    container.innerHTML = '<p class="field-help">No hay grupos de adicionales definidos en script.js.</p>';
+    return;
+  }
+  container.innerHTML = addonGroups.map((group) => `
+    <label class="option-label-card">
+      <span><input type="checkbox" data-product-addon-group="${escapeHtml(group.id)}" ${selectedGroupIds.includes(group.id) ? 'checked' : ''}> ${escapeHtml(group.name)}</span>
+      <span class="option-price">${group.addons.length} opciones</span>
+    </label>
+  `).join('');
 }
 
 function bindEvents() {
@@ -2179,6 +2110,8 @@ function bindEvents() {
       return name ? { name, price: Number(priceStr) || 0 } : null;
     }).filter(Boolean) : [];
 
+    const addonGroupIds = [...document.querySelectorAll('[data-product-addon-group]:checked')]
+      .map((input) => input.dataset.productAddonGroup);
     const removalsRaw = $('product-removals').value.trim();
     let parsedRemovals = removalsRaw ? removalsRaw.split(',').map((str) => str.trim()).filter(Boolean) : [];
 
@@ -2191,6 +2124,7 @@ function bindEvents() {
       image: $('product-image').value.trim(),
       isWeight: $('product-weight').checked,
       addons: parsedAddons,
+      addonGroupIds,
       removals: parsedRemovals,
       sizes: parsedSizes
     };
