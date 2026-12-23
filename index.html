@@ -123,6 +123,21 @@
               </table>
             </div>
           </section>
+          <section class="panel">
+            <div class="panel-head">
+              <div class="section-heading">
+                <div><h2>Grupos de modificadores</h2><p class="admin-help">Crea opciones reutilizables para varios productos.</p></div>
+                <button class="primary-button compact-button" id="new-addon-group" type="button">+ Crear grupo</button>
+              </div>
+            </div>
+            <div class="form-stack">
+              <div id="addon-group-list"></div>
+              <p class="field-help">Los cambios del panel son una vista previa. Copia el arreglo generado y reemplaza <code>addonGroups</code> en <code>script.js</code> para publicarlos para todos los clientes.</p>
+              <label class="form-label" for="addon-groups-code">Código actualizado de grupos</label>
+              <textarea class="textarea-field" id="addon-groups-code" readonly rows="10" style="font-family:monospace; font-size:11px;"></textarea>
+              <button class="secondary-button" id="copy-addon-groups" type="button">Copiar código de grupos</button>
+            </div>
+          </section>
         </div>
       </main>
     </div>
@@ -284,6 +299,33 @@
         <div class="modal-actions">
           <button class="primary-button" type="submit">✓ Guardar</button>
           <button class="secondary-button" id="cancel-product" type="button">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL GRUPO DE MODIFICADORES -->
+  <div class="modal-wrap hidden" id="addon-group-modal">
+    <div class="modal-card small-modal" role="dialog" aria-modal="true" aria-labelledby="addon-group-title">
+      <div class="modal-head">
+        <div><h2 id="addon-group-title">Nuevo grupo</h2><p>Comparte estos modificadores con varias categorías o productos.</p></div>
+        <button class="close-button" id="close-addon-group" type="button" aria-label="Cerrar formulario">×</button>
+      </div>
+      <form class="form-stack" id="addon-group-form">
+        <input id="addon-group-id" type="hidden">
+        <label class="form-label">Nombre del grupo<input class="field" id="addon-group-name" required placeholder="Ej: Adicionales de desayuno"></label>
+        <div class="form-label">
+          <span>Categorías que lo recibirán automáticamente (opcional)</span>
+          <div class="option-list" id="addon-group-categories"></div>
+          <small class="field-help">También puedes asignar este grupo manualmente a productos desde su formulario.</small>
+        </div>
+        <label class="form-label">Modificadores y precio adicional
+          <textarea class="textarea-field" id="addon-group-options" rows="6" required placeholder="Tocineta: 1.5&#10;Huevo: 1"></textarea>
+          <small class="field-help">Escribe una opción por línea con formato <code>Nombre: Precio</code>. Usa 0 si no tiene costo adicional.</small>
+        </label>
+        <div class="modal-actions">
+          <button class="primary-button" type="submit">Guardar grupo</button>
+          <button class="secondary-button" id="cancel-addon-group" type="button">Cancelar</button>
         </div>
       </form>
     </div>

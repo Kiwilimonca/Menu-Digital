@@ -1961,11 +1961,11 @@ function openLayer(id) {
 }
 function closeLayer(id) {
   $(id)?.classList.add('hidden');
-  const anyOpen = ['cart-drawer', 'customization-modal', 'login-modal', 'product-modal', 'code-modal'].some((layer) => !$(layer)?.classList.contains('hidden'));
+  const anyOpen = ['cart-drawer', 'customization-modal', 'login-modal', 'product-modal', 'addon-group-modal', 'code-modal'].some((layer) => !$(layer)?.classList.contains('hidden'));
   if (!anyOpen) $('backdrop')?.classList.add('hidden');
 }
 function closeAllLayers() {
-  ['cart-drawer', 'customization-modal', 'login-modal', 'product-modal', 'code-modal'].forEach((id) => $(id)?.classList.add('hidden'));
+  ['cart-drawer', 'customization-modal', 'login-modal', 'product-modal', 'addon-group-modal', 'code-modal'].forEach((id) => $(id)?.classList.add('hidden'));
   $('backdrop')?.classList.add('hidden');
 }
 
@@ -1976,6 +1976,7 @@ function showAdmin() {
   $('cart-dock')?.classList.add('hidden');
   $('admin-view')?.classList.remove('hidden');
   renderAdminTable();
+  renderAddonGroups();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 function showMenu() {
@@ -2039,6 +2040,107 @@ function renderProductAddonGroups(selectedGroupIds) {
   `).join('');
 }
 
+function renderAddonGroups() {
+  const container = $('addon-group-list');
+  if (container) {
+    container.innerHTML = addonGroups.length ? addonGroups.map((group) => `
+      <div class="cart-line">
+        <div class="line-top">
+          <span class="line-name">${escapeHtml(group.name)}</span>
+          <div class="table-actions">
+            <button class="small-action" data-edit-addon-group="${escapeHtml(group.id)}" type="button" aria-label="Editar ${escapeHtml(group.name)}">✎</button>
+            <button class="small-action danger" data-delete-addon-group="${escapeHtml(group.id)}" type="button" aria-label="Eliminar ${escapeHtml(group.name)}">×</button>
+          </div>
+        </div>
+        <div class="line-detail">${escapeHtml(group.categories.length ? group.categories.join(', ') : 'Sin categorías automáticas')} · ${group.addons.length} modificadores: ${escapeHtml(group.addons.map((addon) => `${addon.name} (+${money(addon.price)})`).join(', '))}</div>
+      </div>
+    `).join('') : '<p class="admin-help">Todavía no hay grupos. Crea uno para reutilizar modificadores entre productos.</p>';
+    container.querySelectorAll('[data-edit-addon-group]').forEach((button) => {
+      button.addEventListener('click', () => openAddonGroupForm(button.dataset.editAddonGroup));
+    });
+    container.querySelectorAll('[data-delete-addon-group]').forEach((button) => {
+      button.addEventListener('click', () => deleteAddonGroup(button.dataset.deleteAddonGroup));
+    });
+  }
+  const codeOutput = $('addon-groups-code');
+  if (codeOutput) codeOutput.value = `const addonGroups = ${JSON.stringify(addonGroups, null, 2)};`;
+}
+
+function renderAddonGroupCategories(selectedCategories = []) {
+  const container = $('addon-group-categories');
+  if (!container) return;
+  container.innerHTML = categories.slice(1).map((category) => `
+    <label class="option-label-card">
+      <span><input type="checkbox" data-addon-group-category="${escapeHtml(category)}" ${selectedCategories.includes(category) ? 'checked' : ''}> ${escapeHtml(category)}</span>
+    </label>
+  `).join('');
+}
+
+function openAddonGroupForm(groupId = '') {
+  const group = addonGroups.find((item) => item.id === groupId);
+  $('addon-group-title').textContent = group ? 'Editar grupo' : 'Nuevo grupo';
+  $('addon-group-id').value = group?.id || '';
+  $('addon-group-name').value = group?.name || '';
+  $('addon-group-options').value = (group?.addons || []).map((addon) => `${addon.name}: ${addon.price}`).join('\n');
+  renderAddonGroupCategories(group?.categories || []);
+  openLayer('addon-group-modal');
+}
+
+function deleteAddonGroup(groupId) {
+  const index = addonGroups.findIndex((group) => group.id === groupId);
+  if (index < 0 || !window.confirm(`¿Eliminar el grupo "${addonGroups[index].name}"?`)) return;
+  addonGroups.splice(index, 1);
+  renderAddonGroups();
+  renderProductAddonGroups([]);
+  showToast('Grupo eliminado. Copia el código actualizado para publicarlo.');
+}
+
+function addonGroupIdForName(name, currentId = '') {
+  const slug = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'grupo-modificadores';
+  let candidate = slug;
+  let suffix = 2;
+  while (addonGroups.some((group) => group.id === candidate && group.id !== currentId)) {
+    candidate = `${slug}-${suffix}`;
+    suffix += 1;
+  }
+  return candidate;
+}
+
+function parseAddonGroupOptions(rawOptions) {
+  const entries = rawOptions.split(/[\n,]/).map((entry) => entry.trim()).filter(Boolean);
+  if (!entries.length) return null;
+  const addons = [];
+  const addonNames = new Set();
+  for (const entry of entries) {
+    const separatorIndex = entry.lastIndexOf(':');
+    const name = entry.slice(0, separatorIndex).trim();
+    const priceText = entry.slice(separatorIndex + 1).trim();
+    const price = Number(priceText);
+    const normalizedName = name.toLocaleLowerCase();
+    if (separatorIndex < 1 || !name || !priceText || !Number.isFinite(price) || price < 0 || addonNames.has(normalizedName)) return null;
+    addonNames.add(normalizedName);
+    addons.push({ name, price });
+  }
+  return addons;
+}
+
+async function copyAddonGroupsCode() {
+  const codeOutput = $('addon-groups-code');
+  if (!codeOutput) return;
+  codeOutput.select();
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(codeOutput.value);
+    } else if (!document.execCommand('copy')) {
+      throw new Error('El navegador no pudo copiar el código.');
+    }
+    showToast('Código copiado. Reemplaza addonGroups en script.js para publicarlo.');
+  } catch (error) {
+    showToast(error.message || 'No se pudo copiar. Selecciona y copia el código manualmente.');
+  }
+}
+
 function bindEvents() {
   $('search-input')?.addEventListener('input', (event) => { searchText = event.target.value; renderMenu(); });
   $('brand-home')?.addEventListener('click', () => { activeCategory = 'Todos'; searchText = ''; if ($('search-input')) $('search-input').value = ''; renderCategories(); renderMenu(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
@@ -2093,6 +2195,42 @@ function bindEvents() {
   $('new-product')?.addEventListener('click', () => openProductForm());
   $('close-product')?.addEventListener('click', () => closeLayer('product-modal'));
   $('cancel-product')?.addEventListener('click', () => closeLayer('product-modal'));
+  $('new-addon-group')?.addEventListener('click', () => openAddonGroupForm());
+  $('close-addon-group')?.addEventListener('click', () => closeLayer('addon-group-modal'));
+  $('cancel-addon-group')?.addEventListener('click', () => closeLayer('addon-group-modal'));
+  $('copy-addon-groups')?.addEventListener('click', copyAddonGroupsCode);
+
+  $('addon-group-form')?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const id = $('addon-group-id').value;
+    const name = $('addon-group-name').value.trim();
+    const duplicateName = addonGroups.some((group) =>
+      group.id !== id && group.name.toLocaleLowerCase() === name.toLocaleLowerCase()
+    );
+    const addons = parseAddonGroupOptions($('addon-group-options').value.trim());
+    if (!name || duplicateName) {
+      showToast(duplicateName ? 'Ya existe un grupo con ese nombre.' : 'Escribe un nombre para el grupo.');
+      return;
+    }
+    if (!addons) {
+      showToast('Revisa los modificadores: usa una opción única por línea con formato Nombre: Precio.');
+      return;
+    }
+    const group = {
+      id: id || addonGroupIdForName(name),
+      name,
+      categories: [...document.querySelectorAll('[data-addon-group-category]:checked')]
+        .map((input) => input.dataset.addonGroupCategory),
+      addons
+    };
+    const existingIndex = addonGroups.findIndex((item) => item.id === id);
+    if (existingIndex < 0) addonGroups.push(group);
+    else addonGroups[existingIndex] = group;
+    renderAddonGroups();
+    renderProductAddonGroups([]);
+    closeLayer('addon-group-modal');
+    showToast('Grupo guardado. Copia el código actualizado para publicarlo.');
+  });
 
   $('product-form')?.addEventListener('submit', (event) => {
     event.preventDefault();

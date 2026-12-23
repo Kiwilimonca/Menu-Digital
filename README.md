@@ -1,20 +1,7 @@
 # Menu-Digital
 
-## Grupos reutilizables de adicionales
+## Grupos reutilizables de modificadores
 
-Los grupos se definen una sola vez en `addonGroups` al inicio de `script.js`. Cada grupo tiene un `id` único, un nombre, una lista de categorías y sus adicionales con precio. Los productos de esas categorías reciben el grupo automáticamente. Por ejemplo, el grupo `adicionales-jugos` ya se aplica a `Jugos Básicos` y `Jugos duplicados`.
+En la zona de administración, usa **Crear grupo** para definir el nombre, las categorías y las opciones con precio adicional (una por línea con formato `Nombre: Precio`). Los productos de las categorías seleccionadas reciben el grupo automáticamente; también puedes asignarlo manualmente en el formulario de un producto. El grupo `adicionales-jugos` ya se aplica a `Jugos Básicos` y `Jugos duplicados`.
 
-```js
-{
-  id: 'adicionales-desayuno',
-  name: 'Adicionales de desayuno',
-  categories: ['Sandwiches'],
-  addons: [
-    { name: 'Nombre del adicional', price: 1 }
-  ]
-}
-```
-
-Para asignar un grupo a un producto sin aplicarlo a toda su categoría, selecciona el grupo en el formulario de administración. El código generado para ese producto incluirá `addonGroupIds`. Los adicionales que ya estén en `product.addons` siguen funcionando y pueden complementar o reemplazar por nombre a los del grupo.
-
-La administración genera código para copiar en `script.js`; los cambios no se guardan automáticamente en un servidor.
+Al guardar un grupo, la administración actualiza una vista previa del arreglo `addonGroups`. Copia el arreglo generado y reemplaza la declaración `const addonGroups = [...]` al inicio de `script.js` para publicarlo para todos los clientes. Como el sitio es estático y no tiene backend, los cambios del panel por sí solos no se guardan ni se publican. Los adicionales individuales existentes en `product.addons` siguen funcionando y pueden complementar o reemplazar por nombre a los de un grupo.
