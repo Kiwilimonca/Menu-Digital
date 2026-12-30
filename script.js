@@ -196,6 +196,17 @@ let products = [
     "sizes": []
   },
   {
+    "id": 1794180586515,
+    "name": "Duplicado Fresa Cambur",
+    "category": "Jugos duplicados",
+    "desc": "",
+    "price": 3.5,
+    "image": "image/Kiwilimon.jpg",
+    "isWeight": false,
+    "removals": ["Sin azucar"],
+    "sizes": []
+  },
+  {
     "id": 1794180633243,
     "name": "Duplicado Fresa Mora",
     "category": "Jugos duplicados",
