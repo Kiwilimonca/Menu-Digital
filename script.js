@@ -77,7 +77,7 @@ let products = [
     "name": "Jugo de Mango",
     "category": "Jugos Básicos",
     "desc": "",
-    "price": 4,50,
+    "price": 4.50,
     "image": "image/Kiwilimon.jpg",
     "isWeight": false,
     "removals": ["Sin azucar"],
